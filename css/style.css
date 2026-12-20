@@ -299,7 +299,7 @@ body.home-page {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    background-image: linear-gradient(rgba(245, 242, 246, 0.85), rgba(245, 242, 246, 0.85)), url("../media/Animebg.jpg");
+    background-image: linear-gradient(rgba(245, 242, 246, 0.85), rgba(245, 242, 246, 0.85)), url("../media/animebg.jpg");
 }
 
 /* Footer */
