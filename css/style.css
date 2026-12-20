@@ -349,10 +349,18 @@ body.reduced-stimulation * {
     animation: none !important;
 }
 
-/* Phone screens: menu display switches to column layout: under 600px */
-@media only screen and (max-width: 600px) {
+/* Phone screens: menu display switches to column layout: width < 600px */
+@media only screen and (max-width: 599px) {
     header {
         padding: 16px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 24px;
     }
 
     .menu {
@@ -371,5 +379,27 @@ body.reduced-stimulation * {
 
     main {
         padding: 16px;
+    }
+
+    section ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Tablet: between 600px and 1024px */
+@media only screen and (min-width: 600px) and (max-width: 1024px) {
+    main {
+        padding: 20px;
+    }
+
+    section ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop: > 1024px */
+@media only screen and (min-width: 1025px) {
+    main {
+        padding: 32px;
     }
 }
