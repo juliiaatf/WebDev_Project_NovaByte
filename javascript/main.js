@@ -1,16 +1,16 @@
-// Accordion (About page) - resource from w3schools + lecture notes
-var buttons = document.getElementsByClassName("accordion");
+// Accordion (About page) - resource from w3schools + freecodecamp + lecture notes
+const buttons = document.getElementsByClassName("accordion");
 
-for (var i = 0; i < buttons.length; i++) {
+for (let i = 0; i < buttons.length; i++) {
   buttons[i].addEventListener("click", function() {
+    const panelId = this.getAttribute("aria-controls");
+    const panel = document.getElementById(panelId);
 
-    var panelId = this.getAttribute("aria-controls");
-    var panel = document.getElementById(panelId);
-    
     if (panel.hidden === true) {
       panel.hidden = false;
       this.setAttribute("aria-expanded", "true");
-    } else {
+    }
+    else {
       panel.hidden = true;
       this.setAttribute("aria-expanded", "false");
     }
@@ -19,49 +19,50 @@ for (var i = 0; i < buttons.length; i++) {
 }
 
 // Reduced stimulation (all pages)
-var toggleButton = document.getElementById("accessibility-toggle");
+const toggleButton = document.getElementById("accessibility-toggle");
 
 function setMode(isOn) {
     if (isOn === true) {
         document.body.classList.add("reduced-stimulation");
-    } else {
+    }
+    else {
         document.body.classList.remove("reduced-stimulation");
     }
     toggleButton.setAttribute("aria-pressed", isOn);
 
-    var settings = { reducedStimulation: isOn };
+    const settings = { reducedStimulation: isOn };
     localStorage.setItem("settings", JSON.stringify(settings));
 }
 
-if (toggleButton) { 
-    var saved = localStorage.getItem("settings") 
+if (toggleButton) {
+    const saved = localStorage.getItem("settings");
     if (saved !== null) {
-        var settings = JSON.parse(saved);
-        setMode(settings.reducedStimulation);
+        const savedSettings = JSON.parse(saved);
+        setMode(savedSettings.reducedStimulation);
     }
 
     toggleButton.addEventListener("click", function() {
-        var isOn = document.body.classList.contains("reduced-stimulation");
+        const isOn = document.body.classList.contains("reduced-stimulation");
         setMode(!isOn);
     });
 }
 
 // Contact form validation
-var form = document.getElementById("contact-form");
+const form = document.getElementById("contact-form");
 
 if (form) {
-    form.addEventListener("submit", function (event) {
+    form.addEventListener("submit", function(event) {
         // Stop the form from sending to check it first
         event.preventDefault();
 
-        var name = document.getElementById("name").value.trim();
-        var email = document.getElementById("email").value.trim();
-        var method = document.getElementById("contact-method").value;
-        var phone = document.getElementById("phone").value.trim();
-        var message = document.getElementById("message").value.trim();
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const method = document.getElementById("contact-method").value;
+        const phone = document.getElementById("phone").value.trim();
+        const message = document.getElementById("message").value.trim();
 
-        var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-        var phoneRegex = /^[0-9 +-]{7,15}$/;
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        const phoneRegex = /^[0-9 +-]{7,15}$/;
 
         let allGood = true;
 
@@ -92,15 +93,16 @@ if (form) {
             allGood = false;
         }
 
-        var status = document.getElementById("form-status");
+        const status = document.getElementById("form-status");
 
         if (allGood === true) {
             status.className = "success";
             status.textContent = "Thank you, " + name + "! We received your message.";
             form.reset();
-        } else {
+        }
+        else {
             status.className = "error-summary";
             status.textContent = "Please fix the errors above and try again.";
         }
     });
-}    
+}
