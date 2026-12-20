@@ -397,7 +397,7 @@ body.reduced-stimulation * {
     }
 }
 
-/* Desktop: > 1024px */
+/* Desktop: >= 1024px */
 @media only screen and (min-width: 1025px) {
     main {
         padding: 32px;
