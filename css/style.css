@@ -81,7 +81,7 @@ a:focus, button:focus, summary:focus, input:focus, textarea:focus, select:focus 
     left:0
 }
 
-/* Header and navigation menu */
+/* Header */
 header {
     background-color: #7522A8;
     border-bottom: 4px solid #7522A8;
@@ -92,6 +92,7 @@ header a:focus, header button:focus {
     outline-color: #FFFFFF;
 }
 
+/* Navigation menu: uses flexbox */
 .menu {
     display: flex;
     flex-wrap: wrap;
@@ -151,7 +152,7 @@ main {
     padding: 24px;
 }
 
-/* Cards */
+/* Cards: containing the anime shows*/
 section ul {
     list-style: none;
     padding: 0;
@@ -177,7 +178,7 @@ article h3 {
     margin-top: 0;
 }
 
-/* The images have different sizes: make them thesame shape */
+/* The images have different sizes: makes them thesame shape */
 article img {
     width: 100%;
     aspect-ratio: 4 / 3;
@@ -198,7 +199,7 @@ summary {
     color: #7522A8;
 }
 
-/* Accordion (About page) */
+/* Accordion: about page */
 
 .accordion-heading {
     margin: 0;
@@ -234,7 +235,7 @@ summary {
     border-top: none;
 }
 
-/* Contact form */
+/* Contact form - includes validation styles */
 label {
     display: block;
     margin-bottom: 4px;
@@ -302,7 +303,7 @@ body.home-page {
     background-image: linear-gradient(rgba(245, 242, 246, 0.85), rgba(245, 242, 246, 0.85)), url("../media/animebg.jpg");
 }
 
-/* Footer */
+/* Footer: includes link to contact page*/
 footer {
     background-color: #1F1C21;
     color: #F5F2F6;
@@ -322,7 +323,7 @@ footer a:hover {
     color: #FFFFFF;
 }
 
-/* Reduced stimulation */
+/* Reduced stimulation: grayscale for accessibility*/
 body.reduced-stimulation {
     background-color: #EDEBEE;
 }
@@ -348,7 +349,7 @@ body.reduced-stimulation * {
     animation: none !important;
 }
 
-/* Small screens */
+/* Phone screens: menu display switches to column layout*/
 @media only screen and (max-width: 600px) {
     header {
         padding: 16px;
