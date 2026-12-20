@@ -1,0 +1,374 @@
+/* Base */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia,"Times New Roman",serif;
+    font-size: 16px;
+    line-height: 25px;
+    color: #1F1C21;
+    background-color: #F5F2F6;
+}
+
+h1 {
+    font-size: 32px;
+    margin: 0 0 12px;
+    line-height: 20px;
+    color: #19161b;
+}
+
+h2 {
+    font-size: 28px;
+    margin-top: 0;
+    line-height: 20px;
+    color: #7522A8;
+}
+
+h3 {
+    font-size: 24px;
+    line-height: 20px;
+    color: #7522A8;
+}
+
+h1 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1 a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+p, li {
+    max-width: 520px;
+}
+
+a {
+    color:#7522A8;
+}
+
+a:hover{
+    color:#A82298
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Shows where the keyboard focus is */
+a:focus, button:focus, summary:focus, input:focus, textarea:focus, select:focus {
+    outline: 3px solid #1F1C21;
+    outline-offset: 3px;
+}
+
+/* Skip link (hidden until you press Tab)*/
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background-color: #1F1C21;
+    color: #F5F2F6;
+    padding: 12px 16px;
+}
+
+.skip-link:focus {
+    left:0
+}
+
+/* Header and navigation menu */
+header {
+    background-color: #7522A8;
+    border-bottom: 4px solid #7522A8;
+    padding: 16px 24px;
+}
+
+header a:focus, header button:focus {
+    outline-color: #FFFFFF;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.menu a {
+    padding: 8px 18px;
+    border: 2px solid #7522A8;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #7522A8;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.menu a:hover {
+    background-color: #7522A8;
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+}
+
+.menu a.current {
+    background-color: #7522A8;
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+}
+
+/* Accessibility button (box model: width, height, padding, margin, border)*/
+#accessibility-toggle {
+    width: 230px;
+    height: 44px;
+    padding: 8px 16px;
+    margin: 4px 0 4px 8px;
+    border: 2px solid #1F1C21;
+    border-radius: 6px;
+    background-color: #F5F2F6;
+    color: #1F1C21;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#accessibility-toggle[aria-pressed="true"] {
+    background-color: #1F1C21;
+    color: #FFFFFF;
+    border-color: #FFFFFF;
+}
+
+/* Main content */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+/* Cards */
+section ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+article {
+    background-color: #FFFFFF;
+    border: 2px solid #D5D0D8;
+    border-radius: 10px;
+    padding: 16px;
+    height: 100%;
+    transition: box-shadow 0.3s ease;
+}
+
+article:hover {
+    box-shadow: 0 4px 12px rgba(31, 28, 33, 0.25);
+}
+
+article h3 {
+    margin-top: 0;
+}
+
+/* The images have different sizes: make them thesame shape */
+article img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin-bottom: 16px;
+}
+
+details {
+    background-color: #FFFFFF;
+    border: 2px solid #7522A8;
+    border-radius: 6px;
+    padding: 8px 12px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #7522A8;
+}
+
+/* Accordion (About page) */
+
+.accordion-heading {
+    margin: 0;
+}
+
+.accordion {
+    width: 100%;
+    padding: 18px;
+    background-color: #E8D9F0;
+    color: #1F1C21;
+    border: 2px solid #7522A8;
+    text-align: left;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.accordion:hover {
+    background-color: #CF9DC9;
+}
+
+.active {
+    background-color: #7522A8;
+    color: #FFFFFF;
+}
+
+.panel {
+    padding: 0 18px;
+    background-color: #FFFFFF;
+    border: 2px solid #7522A8;
+    border-top: none;
+}
+
+/* Contact form */
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    max-width: 480px;
+    padding: 10px;
+    border: 2px solid #1F1C21;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #1F1C21;
+    font-family: inherit;
+    font-size: 1rem;
+}
+button[type="submit"] {
+    padding: 12px 24px;
+    background-color: #7522A8;
+    color: #FFFFFF;
+    border: 2px solid #7522A8;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: #A82298;
+    border-color: #A82298;
+}
+
+.error {
+    display: block;
+    margin-top: 4px;
+    color: #B00020;
+    font-weight: bold;
+}
+
+.success {
+    padding: 12px 16px;
+    border: 2px solid #1B6E3A;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #1B5E31;
+    font-weight: bold;
+}
+
+.error-summary {
+    padding: 12px 16px;
+    border: 2px solid #B00020;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #B00020;
+    font-weight: bold;
+}
+
+/* Background images: home page, about + contact pages */
+body.home-page {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-image: linear-gradient(rgba(245, 242, 246, 0.85), rgba(245, 242, 246, 0.85)), url("../media/Animebg.jpg");
+}
+
+/* Footer */
+footer {
+    background-color: #1F1C21;
+    color: #F5F2F6;
+    padding: 24px;
+    text-align: center;
+}
+
+footer p {
+    max-width: none;
+}
+
+footer a {
+    color: #CF9DC9;
+}
+
+footer a:hover {
+    color: #FFFFFF;
+}
+
+/* Reduced stimulation */
+body.reduced-stimulation {
+    background-color: #EDEBEE;
+}
+
+body.reduced-stimulation.home-page {
+    background-image: none;
+}
+
+body.reduced-stimulation img {
+    filter: grayscale(100%);
+}
+
+body.reduced-stimulation h1,
+body.reduced-stimulation h2,
+body.reduced-stimulation h3,
+body.reduced-stimulation summary,
+body.reduced-stimulation caption {
+    color: #1F1C21;
+}
+
+body.reduced-stimulation * {
+    transition: none !important;
+    animation: none !important;
+}
+
+/* Small screens */
+@media only screen and (max-width: 600px) {
+    header {
+        padding: 16px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .menu a {
+        text-align: center;
+    }
+
+    #accessibility-toggle {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    main {
+        padding: 16px;
+    }
+}

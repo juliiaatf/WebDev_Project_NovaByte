@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-US"> <!--Set the language to English-->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Welcome to Anime Haven, a place to freely explore anime and manga.">
+        <meta name="author" content="Julia Thran Fernandez">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../css/style.css">
+        <title>Contact us -Anime Haven</title>
+    </head>
+
+    <body class="home-page"> <!-- Same CSS written for the about page -->
+        <a class="skip-link" href="#main-content">Skip to main content</a> <!-- Skip link for accessibility -->
+        <header> <!-- Header -->
+            <h1><a href="../index.html">Anime Haven</a></h1> 
+            <nav class="menu"> <!-- Navigation menu -->
+                <a class="current" href='../index.html'>Home</a>
+                <a href='../pages/about.html'>About</a>
+                <a href='../pages/contact.html'>Contact us</a>
+                <button type="button" id="accessibility-toggle" aria-pressed="false"> <!-- Accessibility toggle button sourced from w3schools -->
+                    Reduced stimulation
+                </button>
+            </nav>
+        </header>
+
+        <main id="main-content"> <!-- Main content -->
+            <h2>Contact us</h2>
+            <p>Do you have a question? Send us a message!</p>
+            
+            <form id="contact-form" action="#" method="post" novalidate>
+                <p>
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                    <span class="error" id="name-error" role="alert"></span>
+                </p>
+
+                <p>
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                    <span class="error" id="email-error" role="alert"></span>
+                </p>
+
+                <p>
+                    <label for="contact-method">Preferred contact method</label>
+                    <select id="contact-method" name="contact-method">
+                        <option value="">Choose an option</option>
+                        <option value="email">Email</option>
+                        <option value="phone">Phone</option>
+                        <option value="none">No preference</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="phone">Phone number (required if you choose phone)</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel">
+                    <span class="error" id="phone-error" role="alert"></span>
+                </p>
+
+                <p>
+                    <label for="message">Your message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                    <span class="error" id="message-error" role="alert"></span>
+                </p>
+
+                <button type="submit">Send Message</button>
+            </form>
+            <div id="form-status" role="status"></div>
+        </main>
+
+        <footer>
+            <p>Copyright &copy; 2026 Anime Haven. Owner: Sofia Martinez.</p>
+            <p><a href="../pages/contact.html">Contact us</a></p>
+        </footer>
+    <script src="../javascript/main.js"></script>
+    </body>
+</html>

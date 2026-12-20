@@ -1,59 +1,114 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US"> <!--Set the language to English-->
     <head>
         <meta charset="UTF-8">
-        <title>Anime heaven</title>
+        <meta name="description" content="Welcome to Anime Haven, a place to freely explore anime and manga.">
+        <meta name="author" content="Julia Thran Fernandez">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/style.css">
+        <title>Anime Haven</title>
     </head>
-    <body>
-        <header>
-            <h1>Anime Heaven</h1>
-            <nav>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#anime">Anime</a></li>
-                    <li><a href="#merchandise">Merchandise</a></li>
-                </ul>
+
+    <body class="home-page"> <!-- Home page class for styling -->
+        <a class="skip-link" href="#main-content">Skip to main content</a> <!-- Skip link for accessibility -->
+        
+        <header> <!-- Header -->
+            <h1><a href="index.html">Anime Haven</a></h1>
+            <nav class="menu"> <!-- Navigation menu -->
+                <a class="current" href='index.html'>Home</a>
+                <a href='pages/about.html'>About</a>
+                <a href='pages/contact.html'>Contact us</a>
+                <button type="button" id="accessibility-toggle" aria-pressed="false"> <!-- Accessibility toggle button sourced from w3schools -->
+                    Reduced stimulation
+                </button>
             </nav>
         </header>
-        <main>
+
+        <main id="main-content"> <!-- Main content -->
             <section>
-            <img src="animebg.jpg" alt="Anime Background Image">
-            <h2>Welcome to Anime Heaven</h2>
-            <p>Discover the best anime series and movies here!</p>
-            <p>Explore our selection of anime goods</p>
+                <h2>Welcome to Anime Haven</h2>
+                <p>Discover the best anime series and movies here!</p>
+                <p>Explore our selection of anime goods</p>
             </section>
 
             <section>
-                <h3>New releases</h3>
-                <article>
-                    <img src="midnightsamurai.jpg" alt="Midnight Samurai">
-                    <!--Fictional anime shows to avoid copyright issues-->
-                    <h4>Midnight Samurai</h4>
-                    <p>Season 2 is now available!</p>
-                </article>
+                <h2>New releases</h2>
+                <ul>
+                    <li>
+                        <article>
+                             <!--Fictional anime shows to avoid copyright issues-->
+                            <h3>Midnight samurai</h3>
+                            <img src="media/Midnightsamurai.jpg" alt="Midnight samurai" width="600" height="400">
+                            <details>
+                                <summary>Season 2 is now available! Expand for more information.</summary>
+                                <p>Midnight samurai follows the story of a samurai who overcomes challenges in a world that has submitted to an eternal night.</p>
+                            </details>
+                        </article>
+                    </li>
+                    <li>
+                        <article>
+                            <h3>Dragon princess</h3>
+                            <img src="media/Dragonprincess.jpg" alt="Dragon princess" width="600" height="700">
+                            <details>
+                                <summary>Season 1 is now available! Expand for more information.</summary>
+                                <p>Dragon princess tells the story of a young girl who gets adopted into her kingdom's dragon royal family.</p>
+                            </details>
+                        </article>
+                    </li>
+                </ul>
             </section>
 
             <section>
                 <h2>Popular series</h2>
-                <article>
-                    <img src="darkwitch.jpg" alt="Dark Witch">
-                    <h4>Dark Witch</h4>
-                    <p>Season 3 is now available!
-                        Explore a world of magic and mystery with Dark Witch!
-                    </p>
-                </article>
+                <ul>
+                    <li>
+                        <article>
+                            <h3>Dark witch</h3>
+                            <img src="media/Darkwitch.jpg" alt="Dark witch" width="600" height="400">
+                            <details>
+                                <summary>Season 3 is now available! Expand for more information.</summary>
+                                <p>Explore a world of magic and mystery in which a girl discovers she suddenly has dark powers.</p>
+                            </details>
+                        </article>
+                    </li>
+                    <li>
+                        <article>
+                            <h3>Ghost twins</h3>
+                            <img src="media/ghosttwins.jpg" alt="Ghost twins" width="600" height="700">
+                            <details>
+                                <summary>Season 2 is now available! Expand for more information.</summary>
+                                <p>Two ghost sisters have haunted a mansion for years, but one of them wants to explore the world of the living. What will happen to her twin?</p>
+                            </details>
+                        </article>
+                    </li>
+                </ul>
             </section>
+
             <section>
-                <h2>Merchandise</h2>
-                <article>
-                    <img src="tokyonights.jpg" alt="Tokyo Nights">
-                    <h4>Anime Posters</h4>
-                    <p>Get your favorite anime posters!</p>
-                </article>
+                <h2>Merchandise posters</h2>
+                <ul>
+                    <li>
+                        <article>
+                            <h3>Anime poster: Tokyo nights</h3>
+                            <img src="media/Tokyonights.jpg" alt="Anime poster: Tokyo nights artwork" width="600" height="400">
+                            <p>Get your favorite anime posters!</p>
+                        </article>
+                    </li>
+                    <li>
+                        <article>
+                            <h3>Anime Poster: Rose girl</h3>
+                            <img src="media/rosegirl.jpg" alt="Anime poster: Rose girl artwork" width="600" height="700">
+                            <p>Get your favorite anime posters!</p>
+                        </article>
+                    </li>
+                </ul>
             </section>
         </main>
+        
         <footer>
-            <p>2026 Anime Heaven. All rights reserved.</p>
+            <p>Copyright &copy; 2026 Anime Haven. Owner: Sofia Martinez.</p>
+            <p><a href="pages/contact.html">Contact us</a></p>
         </footer>
+        <script src="javascript/main.js"></script>
     </body>
 </html>

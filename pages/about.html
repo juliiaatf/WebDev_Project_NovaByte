@@ -1,20 +1,67 @@
 <!DOCTYPE html>
-<html>
-<head>
-
-
-
-</head>
-
-<body>
-
-
-
+<html lang="en-US"> <!--Set the language to English-->
+    <head>
+        <meta charset="UTF-8">
+        <meta name="description" content="Welcome to Anime Haven, a place to freely explore anime and manga.">
+        <meta name="author" content="Julia Thran Fernandez">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../css/style.css">
+        <title>About us - Anime Haven</title>
+    </head>
     
-</body>
+    <body class="home-page"> 
+        <a class="skip-link" href="#main-content">Skip to main content</a> <!-- Skip link for accessibility -->
+        <header> <!-- Header -->
+            <h1><a href="../index.html">Anime Haven</a></h1>
+            <nav class="menu"> <!-- Navigation menu -->
+                <a href='../index.html'>Home</a>
+                <a class="current" href='../pages/about.html'>About</a>
+                <a href='../pages/contact.html'>Contact us</a>
+                <button type="button" id="accessibility-toggle">
+                    Reduced stimulation
+                </button>
+            </nav>
+        </header>
 
+        <main id="main-content"> <!-- Main content -->
+            <section>
+                <h2>About Us</h2>
+                <p>Welcome to Anime Haven!</p>
+                <p>This is a safe space for anime lovers to explore, discover and celebrate their favourite series and movies.</p>
+                <p>Our mission is to spread the joy of anime by bringing fans together and providing a platform where they can discover new recommendations, explore their favourite shows and find merchandise in our shop.</p>
+            </section>
 
+            <section>
+                <h3 class="accordion-heading">
+                    <button type="button" class="accordion" aria-expanded="false" aria-controls="panel-business">Our small business: Expand for more information</button>
+                </h3>
+                <div class="panel" id="panel-business" hidden>
+                    <p>At Anime Haven, we focus on selling your favourite anime posters.</p>
+                    <p>Each of them is sourced from talented artists who capture the most iconic and characteristic details of the shows you love.</p> 
+                    <p>We want to bring a little piece of your favourite anime into your daily life, while also supporting artists within the anime community.</p>
+                </div>
+            </section>
 
-
-
+            <section>
+                <h3 class="accordion-heading">
+                    <button type="button" class="accordion" aria-expanded="false" aria-controls="panel-owner">About the Owner: Expand for more information</button>
+                </h3>
+                <div class="panel" id="panel-owner" hidden>
+                    <p>Hi! My name is Sofia Martinez, and I have been a big anime fan since I was little.</p>
+                    <p>When I started my small business, I wanted to do more than just sell anime merchandise.</p>
+                    <p>I also wanted to contribute to a community that has given me so many happy moments.</p>
+                    <p>This is why I decided to add a few features that would help fans like me discover new anime recommendations and find their next favourite series.</p>
+                    <p>I’m autistic, which inspired me to make the website as accessible and comfortable to navigate as possible.</p>
+                    <p>I know how important accessibility is, and I want to create an inclusive space that keeps in mind people with different accessibility needs, including people like me, so we can all enjoy exploring our love for anime.</p>
+                </div>
+                <p><strong>Thank you for being part of Anime Haven <3</strong></p>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Copyright &copy; 2026 Anime Haven. Owner: Sofia Martinez.</p>
+            <p><a href="../pages/contact.html">Contact us</a></p>
+        </footer>
+        <script src="../javascript/main.js"></script>
+    </body>
 </html>
